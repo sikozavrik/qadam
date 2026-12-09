@@ -20,7 +20,7 @@ To build **Qadam**, a web platform where one subscription gives access to many s
 | 4 | Provide card payment with server-side validation (Luhn, expiry) without storing sensitive card data. | Invalid number or expired date returns 400; only `card_last4` is saved, never the full number or CVV. |
 | 5 | Implement single-use QR check-in (`confirmed` → `visited`) for studio admins. | Scanning the same code a second time is rejected with 400; the first scan adds +1 qadam. |
 | 6 | Implement **Qadam Streak**: visit counter, weekly streak, levels (Newbie … Legend), badges and a Top-10 leaderboard. | Progress bar, badges and ranking update right after a check-in. |
-| 7 | Provide a multi-language UI (English + Russian + Kazakh), search across studios, workouts and bookings, and an admin panel with full CRUD for studios and workouts. | All screens change language together; search is case-insensitive and shows a clear "nothing found" state; admin can create, read, update and delete. |
+| 7 | Provide a multi-language UI (English + Russian), search across studios, workouts and bookings, and an admin panel with full CRUD for studios and workouts. | All screens change language together; search is case-insensitive and shows a clear "nothing found" state; admin can create, read, update and delete. |
 | 8 | Improve speed and reliability: Redis cache for the schedule (TTL + invalidation on booking changes) with in-memory fallback, and workout reminders. | Second schedule request is served from cache; booking clears the cache; the server still starts when Redis is not running. |
 
 ## 4. Target users and roles
