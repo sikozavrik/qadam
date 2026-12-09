@@ -12,7 +12,7 @@ flowchart LR
         UC1(Register / Log in)
         UC2(Browse studios and workouts)
         UC3(Search studios, workouts, bookings)
-        UC4(Switch language EN / RU / KZ)
+        UC4(Switch language EN / RU )
         UC5(Buy or freeze subscription)
         UC6(Book or cancel a workout)
         UC7(Show booking QR code)
